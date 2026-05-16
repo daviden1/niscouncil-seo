@@ -1,0 +1,29 @@
+# robots.txt — niscouncil.it
+# Ultima modifica: 2026-05-16
+
+User-agent: *
+Allow: /
+
+# Block bad bots
+User-agent: PetalBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+# Crawl delay per bot aggressivi
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: dotbot
+Crawl-delay: 10
+
+# Wix internals (NON modificare)
+Disallow: /_partials/
+Disallow: /pro-gallery-webapp/
+Disallow: /_api/
+
+Sitemap: https://daviden1.github.io/niscouncil-seo/sitemap.xml
